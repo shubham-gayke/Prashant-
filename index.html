@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Portfolio of Prashant Laxman Rahinj — Cloud Engineer (AWS, GCP), Linux Administrator (RHEL), and DevOps Automation Specialist with 5+ years of enterprise experience.">
+  <title>Prashant Laxman Rahinj | Cloud, Linux &amp; DevOps Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Ambient glowing background layers -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-cyan"></div>
+    <div class="ambient-orb orb-violet"></div>
+    <div class="ambient-orb orb-emerald"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Prashant Rahinj Home">
+        <span class="brand-mark" aria-hidden="true">PR</span>
+        <span class="brand-text">
+          <span class="brand-name">Prashant Rahinj</span>
+          <span class="brand-role">Cloud • Linux • DevOps</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="nav-list" role="list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#migrations" class="nav-link">Impact</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button
+        type="button"
+        class="mobile-menu-btn"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+      >
+        <span class="hamburger-lines" aria-hidden="true"></span>
+      </button>
+    </div>
+
+    <nav id="mobile-drawer" class="mobile-nav" aria-label="Mobile Navigation" hidden>
+      <ul class="mobile-nav-list" role="list">
+        <li><a href="#about" class="mobile-nav-link">About</a></li>
+        <li><a href="#experience" class="mobile-nav-link">Work Experience Timeline</a></li>
+        <li><a href="#skills" class="mobile-nav-link">Skill Matrix</a></li>
+        <li><a href="#migrations" class="mobile-nav-link">Key Initiatives</a></li>
+        <li><a href="#certifications" class="mobile-nav-link">Certifications &amp; Verification</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section" id="about" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Cloud Associate Engineer @ Mentore Solution</span>
+          </div>
+
+          <h1 id="hero-heading" class="hero-title" tabindex="-1">
+            Engineering Resilient
+            <span class="gradient-text">Cloud &amp; Linux</span>
+            Infrastructure
+          </h1>
+
+          <p class="hero-subtitle">
+            <strong>Prashant Laxman Rahinj</strong> — Cloud, Linux &amp; DevOps Engineer based in Pune, India with
+            <strong>5+ years</strong> of experience across AWS, GCP BigQuery, Red Hat Enterprise Linux, and end-to-end
+            infrastructure automation.
+          </p>
+
+          <p class="hero-summary">
+            Proven track record of automating repetitive operational workloads by <strong>80%</strong>, driving large-scale
+            Oracle &amp; Teradata migrations to Google BigQuery for PayPal India, and sustaining high availability in
+            24&times;7 mission-critical environments with minimal downtime.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#experience" class="btn btn-primary">
+              <span>Explore Work Timeline</span>
+              <svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor" width="18" height="18">
+                <path fill-rule="evenodd" d="M10 3a.75.75 0 01.75.75v10.638l3.96-4.158a.75.75 0 111.08 1.04l-5.25 5.5a.75.75 0 01-1.08 0l-5.25-5.5a.75.75 0 111.08-1.04l3.96 4.158V3.75A.75.75 0 0110 3z" clip-rule="evenodd" />
+              </svg>
+            </a>
+            <a href="#certifications" class="btn btn-glow-secondary">
+              <span>Verify Certifications</span>
+            </a>
+            <a href="./Prashant%20new%20resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+              <svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor" width="18" height="18">
+                <path fill-rule="evenodd" d="M4.5 2A1.5 1.5 0 003 3.5v13A1.5 1.5 0 004.5 18h11a1.5 1.5 0 001.5-1.5V7.621a1.5 1.5 0 00-.44-1.06l-4.12-4.122A1.5 1.5 0 0011.378 2H4.5zm4.75 6.75a.75.75 0 011.5 0v3.546l1.22-1.22a.75.75 0 111.06 1.06l-2.5 2.5a.75.75 0 01-1.06 0l-2.5-2.5a.75.75 0 111.06-1.06l1.22 1.22V8.75z" clip-rule="evenodd" />
+              </svg>
+              <span>Resume PDF</span>
+            </a>
+          </div>
+
+          <ul class="hero-quick-meta" role="list">
+            <li>
+              <svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor" width="16" height="16">
+                <path fill-rule="evenodd" d="M9.69 18.933l.003.001C9.89 19.02 10 19 10 19s.11.02.308-.066l.002-.001.006-.003.018-.008a5.741 5.741 0 00.281-.14c.186-.096.446-.24.757-.433.62-.384 1.445-.966 2.274-1.765C15.302 14.988 17 12.493 17 9A7 7 0 103 9c0 3.492 1.698 5.988 3.355 7.584a13.731 13.731 0 002.273 1.765 11.842 11.842 0 00.976.544l.062.029.018.008.006.003zM10 11.25a2.25 2.25 0 100-4.5 2.25 2.25 0 000 4.5z" clip-rule="evenodd" />
+              </svg>
+              <span>Pune, Maharashtra, India</span>
+            </li>
+            <li>
+              <svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor" width="16" height="16">
+                <path d="M3 4a2 2 0 00-2 2v1.161l8.441 4.221a1.25 1.25 0 001.118 0L19 7.162V6a2 2 0 00-2-2H3z" />
+                <path d="M19 8.839l-7.77 3.885a2.75 2.75 0 01-2.46 0L1 8.839V14a2 2 0 002 2h14a2 2 0 002-2V8.839z" />
+              </svg>
+              <a href="mailto:prahinj119@gmail.com">prahinj119@gmail.com</a>
+            </li>
+            <li>
+              <svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor" width="16" height="16">
+                <path fill-rule="evenodd" d="M2 3.5A1.5 1.5 0 013.5 2h1.148a1.5 1.5 0 011.465 1.175l.716 3.223a1.5 1.5 0 01-1.052 1.767l-.933.267c-.41.117-.643.555-.48.95a11.542 11.542 0 006.254 6.254c.395.163.833-.07.95-.48l.267-.933a1.5 1.5 0 011.767-1.052l3.223.716A1.5 1.5 0 0118 15.352V16.5a1.5 1.5 0 01-1.5 1.5H15c-1.149 0-2.263-.15-3.326-.43A13.022 13.022 0 012.43 8.326 13.019 13.019 0 012 5V3.5z" clip-rule="evenodd" />
+              </svg>
+              <a href="tel:+919765012382">+91 9765012382</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Glowing Infrastructure Telemetry Card -->
+        <aside class="hero-terminal glow-card" aria-label="Infrastructure Profile Summary">
+          <div class="terminal-header">
+            <div class="terminal-dots" aria-hidden="true">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-amber"></span>
+              <span class="dot dot-green"></span>
+            </div>
+            <span class="terminal-title">prashant@cloud-ops:~</span>
+            <span class="terminal-badge">ONLINE</span>
+          </div>
+
+          <div class="terminal-body">
+            <div class="terminal-line">
+              <span class="prompt">$</span>
+              <span class="cmd">cat engineer_profile.json</span>
+            </div>
+            <pre class="terminal-code" tabindex="0" role="region" aria-label="Engineer profile JSON overview"><code>{
+  <span class="json-key">"name"</span>: <span class="json-str">"Prashant Laxman Rahinj"</span>,
+  <span class="json-key">"experience"</span>: <span class="json-str">"5+ Years (2021 - Present)"</span>,
+  <span class="json-key">"clouds"</span>: [<span class="json-str">"AWS"</span>, <span class="json-str">"GCP (BigQuery)"</span>],
+  <span class="json-key">"os_core"</span>: [<span class="json-str">"RHEL"</span>, <span class="json-str">"CentOS"</span>, <span class="json-str">"Ubuntu"</span>],
+  <span class="json-key">"automation"</span>: [<span class="json-str">"Ansible"</span>, <span class="json-str">"Docker"</span>, <span class="json-str">"Jenkins"</span>, <span class="json-str">"Airflow"</span>],
+  <span class="json-key">"impact"</span>: <span class="json-num">"80% workload reduction via automation"</span>
+}</code></pre>
+
+            <div class="kpi-strip">
+              <div class="kpi-item">
+                <span class="kpi-value">5+ yrs</span>
+                <span class="kpi-label">Cloud &amp; Linux</span>
+              </div>
+              <div class="kpi-item">
+                <span class="kpi-value">80%</span>
+                <span class="kpi-label">Effort Automated</span>
+              </div>
+              <div class="kpi-item">
+                <span class="kpi-value">24&times;7</span>
+                <span class="kpi-label">SLA Operations</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Work Experience Timeline Section -->
+    <section class="section" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Career Trajectory</span>
+            <h2 id="experience-heading" class="section-title">Work Experience Timeline</h2>
+            <p class="section-desc">
+              Over five years of progressive engineering across 24&times;7 RHEL data centers, enterprise GCP BigQuery
+              migrations for PayPal India, and AWS cloud operations.
+            </p>
+          </div>
+          <div class="timeline-controls">
+            <button type="button" class="btn btn-sm btn-ghost" id="toggle-all-timeline" aria-pressed="true">
+              Collapse Details
+            </button>
+          </div>
+        </div>
+
+        <ol class="timeline" aria-label="Chronological Work Experience">
+          <!-- Role 1 -->
+          <li class="timeline-item reveal-item" data-status="current">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="marker-core marker-live"></span>
+            </div>
+
+            <article class="timeline-card glow-card">
+              <div class="timeline-meta-row">
+                <div class="timeline-period-group">
+                  <span class="timeline-date">Jan 2026 – Present</span>
+                  <span class="badge badge-live">Current Role</span>
+                </div>
+                <span class="timeline-location">AWS &amp; Hybrid Cloud</span>
+              </div>
+
+              <header class="timeline-header">
+                <h3 class="timeline-role">Cloud Associate Engineer</h3>
+                <p class="timeline-company">Mentore Solution</p>
+              </header>
+
+              <ul class="impact-chips" role="list" aria-label="Key technologies">
+                <li>AWS (EC2, S3, VPC, IAM, RDS)</li>
+                <li>CloudWatch &amp; Grafana</li>
+                <li>Ansible &amp; Cron</li>
+                <li>Jenkins, Git &amp; Docker</li>
+                <li>RHEL / LVM</li>
+              </ul>
+
+              <details class="timeline-details" open>
+                <summary class="timeline-summary">
+                  <span>Key Responsibilities &amp; Deliverables (9)</span>
+                  <span class="summary-chevron" aria-hidden="true"></span>
+                </summary>
+                <ul class="responsibility-list">
+                  <li>Provision, configure and manage AWS resources including EC2, S3, EBS, VPC, IAM and RDS in line with best practices for security and cost.</li>
+                  <li>Monitor cloud infrastructure health and performance using CloudWatch, Nagios and Grafana; respond to alerts and resolve incidents within SLA.</li>
+                  <li>Administer Linux (RHEL, CentOS, Ubuntu) instances on AWS, including patching, user and access management, and storage (LVM) expansion.</li>
+                  <li>Automate routine operational tasks using Ansible, shell scripts and cron to reduce manual effort and configuration drift.</li>
+                  <li>Support CI/CD pipelines with Jenkins, Git and Docker to enable consistent application builds and deployments.</li>
+                  <li>Implement IAM roles and policies, security groups and backup procedures to maintain security and compliance.</li>
+                  <li>Assist in migrating on-premises workloads and application servers to AWS with minimal downtime.</li>
+                  <li>Troubleshoot network, DNS, SSH and application connectivity issues across cloud and hybrid environments.</li>
+                  <li>Maintain technical documentation, runbooks and incident reports; collaborate with cross-functional teams in an Agile environment.</li>
+                </ul>
+              </details>
+            </article>
+          </li>
+
+          <!-- Role 2 -->
+          <li class="timeline-item reveal-item">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="marker-core marker-violet"></span>
+            </div>
+
+            <article class="timeline-card glow-card">
+              <div class="timeline-meta-row">
+                <div class="timeline-period-group">
+                  <span class="timeline-date">May 2023 – Dec 2025</span>
+                  <span class="badge badge-duration">2 yrs 8 mos</span>
+                </div>
+                <span class="timeline-location">Chennai, India</span>
+              </div>
+
+              <header class="timeline-header">
+                <h3 class="timeline-role">Linux Administrator</h3>
+                <p class="timeline-company">
+                  Tata Consultancy Services <span class="company-via">(via 02F Info Solutions Pvt Ltd)</span>
+                </p>
+                <div class="client-banner">
+                  <span><strong>Client:</strong> PayPal India Pvt Ltd</span>
+                  <span class="divider-dot" aria-hidden="true">•</span>
+                  <span><strong>Project:</strong> Teradata Migration</span>
+                </div>
+              </header>
+
+              <ul class="impact-chips" role="list" aria-label="Key technologies and outcomes">
+                <li class="chip-highlight">80% Workload Automated</li>
+                <li>Oracle &amp; Teradata &rarr; GCP BigQuery</li>
+                <li>SQL Tuning &amp; Partitioning</li>
+                <li>Airflow &amp; UC4</li>
+                <li>Ansible &amp; Docker</li>
+                <li>ServiceNow &amp; Jira</li>
+              </ul>
+
+              <details class="timeline-details" open>
+                <summary class="timeline-summary">
+                  <span>Key Responsibilities &amp; Deliverables (13)</span>
+                  <span class="summary-chevron" aria-hidden="true"></span>
+                </summary>
+                <ul class="responsibility-list">
+                  <li>Executed data migration from Oracle and Teradata to Google BigQuery on GCP, covering schema analysis, data extraction and transformation, and validation.</li>
+                  <li>Performed schema analysis of Oracle databases (structure, data types, relationships) to ensure compatibility with BigQuery schema requirements.</li>
+                  <li>Validated migrated data in BigQuery against source systems to confirm accuracy and completeness and detect inconsistencies.</li>
+                  <li>Optimized query performance and data ingestion in BigQuery using partitioning, clustering and SQL tuning.</li>
+                  <li>Developed and implemented automation scripts that reduced repetitive workload by <strong>80%</strong>.</li>
+                  <li>Managed Linux patching and patch management across RHEL, CentOS and Ubuntu servers.</li>
+                  <li>Built and maintained Ansible playbooks and inventories for configuration management and deployment automation.</li>
+                  <li>Supported ETL tasks and Airflow and UC4 job scheduling, maintaining data integrity and pipeline stability.</li>
+                  <li>Contributed to domain migration projects, including Linux and Active Directory integration for authentication transition.</li>
+                  <li>Administered virtualized environments on VMware and Citrix; used Docker for containerized workloads.</li>
+                  <li>Analyzed complex datasets to identify anomalies, trends and risks, improving internal controls.</li>
+                  <li>Proactively identified and resolved issues to minimize downtime; managed incidents and changes through ServiceNow and Jira.</li>
+                  <li>Developed and maintained data analytics standards, protocols and documentation.</li>
+                </ul>
+              </details>
+            </article>
+          </li>
+
+          <!-- Role 3 -->
+          <li class="timeline-item reveal-item">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="marker-core marker-emerald"></span>
+            </div>
+
+            <article class="timeline-card glow-card">
+              <div class="timeline-meta-row">
+                <div class="timeline-period-group">
+                  <span class="timeline-date">Feb 2021 – May 2023</span>
+                  <span class="badge badge-duration">2 yrs 4 mos</span>
+                </div>
+                <span class="timeline-location">Pune, India</span>
+              </div>
+
+              <header class="timeline-header">
+                <h3 class="timeline-role">Linux Engineer</h3>
+                <p class="timeline-company">
+                  HCL Technologies <span class="company-via">(via Om Consultancy Services)</span>
+                </p>
+                <div class="client-banner">
+                  <span><strong>Client:</strong> Etisalat, Dubai</span>
+                  <span class="divider-dot" aria-hidden="true">•</span>
+                  <span><strong>Mode:</strong> 24&times;7 Data Center Operations</span>
+                </div>
+              </header>
+
+              <ul class="impact-chips" role="list" aria-label="Key technologies">
+                <li>24&times;7 RHEL Administration</li>
+                <li>LVM &amp; YUM Repositories</li>
+                <li>SELinux, ACLs &amp; Firewalld</li>
+                <li>DNS, NFS, Apache &amp; SSH</li>
+                <li>Nagios, Grafana &amp; Jenkins</li>
+              </ul>
+
+              <details class="timeline-details" open>
+                <summary class="timeline-summary">
+                  <span>Key Responsibilities &amp; Deliverables (11)</span>
+                  <span class="summary-chevron" aria-hidden="true"></span>
+                </summary>
+                <ul class="responsibility-list">
+                  <li>Delivered remote 24&times;7 administration and support for Red Hat Linux servers in a data center environment.</li>
+                  <li>Monitored system performance (CPU, memory, swap, disk utilization) and the health and stability of Linux environments.</li>
+                  <li>Created and managed users, groups and permissions, including special permissions (SUID, SGID, sticky bit), ACLs, SELinux and Firewalld.</li>
+                  <li>Applied patches, packages and OS upgrades; configured YUM client and server repositories.</li>
+                  <li>Created and extended logical volumes (LVM), managed disk partitioning, and maintained file systems.</li>
+                  <li>Configured and troubleshot services including DNS, NFS, NTP, FTP, SSH, Apache virtual hosts and web servers.</li>
+                  <li>Scheduled and automated jobs using cron; wrote basic shell scripts for routine tasks.</li>
+                  <li>Analyzed system logs, resolved server-down alerts quickly and managed daily and weekly backup operations.</li>
+                  <li>Planned and executed migration of application servers between data centers; deployed and managed application servers.</li>
+                  <li>Handled VMware and Linux issues, coordinated with vendors, hardware teams and server owners, and performed UAT testing.</li>
+                  <li>Worked with Docker, Jenkins, Maven and CI/CD pipelines; monitored systems using Nagios and Grafana.</li>
+                </ul>
+              </details>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Core Skills Matrix Section -->
+    <section class="section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Technical Arsenal</span>
+            <h2 id="skills-heading" class="section-title">Core Skills &amp; Architecture Stack</h2>
+            <p class="section-desc">
+              Full-stack infrastructure capabilities spanning public cloud platforms, enterprise Linux internals, CI/CD
+              automation, observability, and high-volume data warehouses.
+            </p>
+          </div>
+        </div>
+
+        <!-- Skill Domain Filter Bar -->
+        <div class="filter-bar" role="group" aria-label="Filter skill categories">
+          <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">All Domains (8)</button>
+          <button type="button" class="filter-pill" data-filter="cloud" aria-pressed="false">Cloud &amp; Data</button>
+          <button type="button" class="filter-pill" data-filter="devops" aria-pressed="false">DevOps &amp; Automation</button>
+          <button type="button" class="filter-pill" data-filter="systems" aria-pressed="false">Linux &amp; Virtualization</button>
+          <button type="button" class="filter-pill" data-filter="ops" aria-pressed="false">Monitoring &amp; Security</button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- 1. Cloud Platforms -->
+          <article class="skill-card glow-card reveal-item" data-category="cloud">
+            <div class="skill-card-head">
+              <span class="skill-icon icon-cyan" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="22" height="22">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M6.5 19h11a4.5 4.5 0 00.9-8.91A5.5 5.5 0 007.8 8.3 4 4 0 006.5 19z" />
+                </svg>
+              </span>
+              <div>
+                <h3 class="skill-title">Cloud Platforms</h3>
+                <p class="skill-subtitle">AWS &amp; Google Cloud</p>
+              </div>
+            </div>
+            <ul class="skill-tags" role="list">
+              <li>AWS EC2</li>
+              <li>S3</li>
+              <li>IAM</li>
+              <li>VPC</li>
+              <li>EBS</li>
+              <li>CloudWatch</li>
+              <li>RDS</li>
+              <li>Route 53</li>
+              <li>Google Cloud Platform (GCP)</li>
+              <li>BigQuery</li>
+            </ul>
+          </article>
+
+          <!-- 2. Operating Systems -->
+          <article class="skill-card glow-card reveal-item" data-category="systems">
+            <div class="skill-card-head">
+              <span class="skill-icon icon-emerald" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="22" height="22">
+                  <rect x="3" y="4" width="18" height="14" rx="2" />
+                  <path stroke-linecap="round" d="M7 9l3 2.5L7 14M12 14h5" />
+                </svg>
+              </span>
+              <div>
+                <h3 class="skill-title">Operating Systems</h3>
+                <p class="skill-subtitle">Enterprise Linux &amp; Unix</p>
+              </div>
+            </div>
+            <ul class="skill-tags" role="list">
+              <li>Red Hat Enterprise Linux (RHEL)</li>
+              <li>CentOS</li>
+              <li>Ubuntu</li>
+              <li>Unix</li>
+              <li>Windows</li>
+            </ul>
+          </article>
+
+          <!-- 3. DevOps & Automation -->
+          <article class="skill-card glow-card reveal-item" data-category="devops">
+            <div class="skill-card-head">
+              <span class="skill-icon icon-violet" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="22" height="22">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v3m0 12v3M4.93 4.93l2.12 2.12m9.9 9.9l2.12 2.12M3 12h3m12 0h3M4.93 19.07l2.12-2.12m9.9-9.9l2.12-2.12" />
+                  <circle cx="12" cy="12" r="3.5" />
+                </svg>
+              </span>
+              <div>
+                <h3 class="skill-title">DevOps &amp; Automation</h3>
+                <p class="skill-subtitle">CI/CD &amp; Orchestration</p>
+              </div>
+            </div>
+            <ul class="skill-tags" role="list">
+              <li>Ansible (playbooks, inventory)</li>
+              <li>Docker</li>
+              <li>Jenkins</li>
+              <li>Maven</li>
+              <li>CI/CD pipelines</li>
+              <li>Git</li>
+              <li>Shell scripting</li>
+              <li>Cron</li>
+              <li>Apache Airflow</li>
+              <li>UC4</li>
+            </ul>
+          </article>
+
+          <!-- 4. Monitoring & Logging -->
+          <article class="skill-card glow-card reveal-item" data-category="ops">
+            <div class="skill-card-head">
+              <span class="skill-icon icon-amber" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="22" height="22">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 13h3l2.5-6 4 10 2.5-4H21" />
+                </svg>
+              </span>
+              <div>
+                <h3 class="skill-title">Monitoring &amp; Logging</h3>
+                <p class="skill-subtitle">Observability &amp; Alerts</p>
+              </div>
+            </div>
+            <ul class="skill-tags" role="list">
+              <li>Nagios</li>
+              <li>Grafana</li>
+              <li>Q-Monitor</li>
+              <li>Iris</li>
+              <li>CloudWatch</li>
+              <li>System &amp; Application Log Analysis</li>
+            </ul>
+          </article>
+
+          <!-- 5. Databases & Data Warehouse -->
+          <article class="skill-card glow-card reveal-item" data-category="cloud">
+            <div class="skill-card-head">
+              <span class="skill-icon icon-cyan" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="22" height="22">
+                  <ellipse cx="12" cy="6" rx="7" ry="3" />
+                  <path d="M5 6v6c0 1.66 3.13 3 7 3s7-1.34 7-3V6" />
+                  <path d="M5 12v6c0 1.66 3.13 3 7 3s7-1.34 7-3v-6" />
+                </svg>
+              </span>
+              <div>
+                <h3 class="skill-title">Databases &amp; Data Warehouse</h3>
+                <p class="skill-subtitle">Migration &amp; SQL Tuning</p>
+              </div>
+            </div>
+            <ul class="skill-tags" role="list">
+              <li>Oracle</li>
+              <li>MySQL</li>
+              <li>SQL</li>
+              <li>Teradata</li>
+              <li>Google BigQuery</li>
+            </ul>
+          </article>
+
+          <!-- 6. Networking & Services -->
+          <article class="skill-card glow-card reveal-item" data-category="ops">
+            <div class="skill-card-head">
+              <span class="skill-icon icon-emerald" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="22" height="22">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 3v5c0 4.97-3.05 9.18-7 10-3.95-.82-7-5.03-7-10V6l7-3z" />
+                </svg>
+              </span>
+              <div>
+                <h3 class="skill-title">Networking &amp; Services</h3>
+                <p class="skill-subtitle">Protocols, Hardening &amp; Web</p>
+              </div>
+            </div>
+            <ul class="skill-tags" role="list">
+              <li>DNS</li>
+              <li>NFS</li>
+              <li>NTP</li>
+              <li>FTP</li>
+              <li>SSH</li>
+              <li>SCP</li>
+              <li>Rsync</li>
+              <li>Apache</li>
+              <li>Tomcat</li>
+              <li>Firewalld</li>
+              <li>SELinux</li>
+              <li>ACLs</li>
+            </ul>
+          </article>
+
+          <!-- 7. Virtualization -->
+          <article class="skill-card glow-card reveal-item" data-category="systems">
+            <div class="skill-card-head">
+              <span class="skill-icon icon-violet" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="22" height="22">
+                  <rect x="4" y="4" width="7" height="7" rx="1.5" />
+                  <rect x="13" y="4" width="7" height="7" rx="1.5" />
+                  <rect x="4" y="13" width="7" height="7" rx="1.5" />
+                  <rect x="13" y="13" width="7" height="7" rx="1.5" />
+                </svg>
+              </span>
+              <div>
+                <h3 class="skill-title">Virtualization</h3>
+                <p class="skill-subtitle">Enterprise Hypervisors</p>
+              </div>
+            </div>
+            <ul class="skill-tags" role="list">
+              <li>VMware</li>
+              <li>Citrix</li>
+              <li>Docker Containers</li>
+              <li>LVM Storage</li>
+            </ul>
+          </article>
+
+          <!-- 8. Tools & Methodologies -->
+          <article class="skill-card glow-card reveal-item" data-category="devops">
+            <div class="skill-card-head">
+              <span class="skill-icon icon-amber" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="22" height="22">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" />
+                </svg>
+              </span>
+              <div>
+                <h3 class="skill-title">Tools &amp; Methodologies</h3>
+                <p class="skill-subtitle">ITSM &amp; Delivery</p>
+              </div>
+            </div>
+            <ul class="skill-tags" role="list">
+              <li>Jira</li>
+              <li>ServiceNow</li>
+              <li>PuTTY</li>
+              <li>Jupyter</li>
+              <li>SDLC</li>
+              <li>Agile</li>
+              <li>Scrum</li>
+              <li>UAT Testing</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Initiatives / Architecture Highlights -->
+    <section class="section" id="migrations" aria-labelledby="migrations-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Highlighted Delivery</span>
+            <h2 id="migrations-heading" class="section-title">Key Initiatives &amp; Operational Impact</h2>
+            <p class="section-desc">
+              Real-world production migrations, automation frameworks, and high-availability architectures delivered across
+              global enterprise teams.
+            </p>
+          </div>
+        </div>
+
+        <div class="initiatives-grid">
+          <article class="initiative-card glow-card reveal-item">
+            <span class="initiative-tag">PayPal India • TCS</span>
+            <h3 class="initiative-title">Oracle &amp; Teradata to GCP BigQuery Migration</h3>
+            <p class="initiative-copy">
+              End-to-end schema compatibility analysis, ETL extraction, validation against source systems, and BigQuery
+              performance optimization using partitioning, clustering, and SQL tuning alongside Airflow &amp; UC4 scheduling.
+            </p>
+            <div class="initiative-metric">
+              <span class="metric-pill">80% Repetitive Workload Reduced</span>
+            </div>
+          </article>
+
+          <article class="initiative-card glow-card reveal-item">
+            <span class="initiative-tag">Mentore Solution • AWS</span>
+            <h3 class="initiative-title">AWS Cloud Provisioning &amp; CI/CD Operations</h3>
+            <p class="initiative-copy">
+              Designed and administered secure AWS topologies (EC2, S3, EBS, VPC, IAM, RDS) with CloudWatch, Nagios, and
+              Grafana observability, Ansible configuration drift prevention, and Jenkins + Docker delivery pipelines.
+            </p>
+            <div class="initiative-metric">
+              <span class="metric-pill">Security, Cost &amp; SLA Aligned</span>
+            </div>
+          </article>
+
+          <article class="initiative-card glow-card reveal-item">
+            <span class="initiative-tag">Etisalat, Dubai • HCL</span>
+            <h3 class="initiative-title">24&times;7 RHEL Data Center &amp; Server Migrations</h3>
+            <p class="initiative-copy">
+              Sustained 24&times;7 data center availability across Red Hat Enterprise Linux fleets, managing LVM storage,
+              SELinux/Firewalld hardening, YUM repositories, and seamless inter-data-center application migrations.
+            </p>
+            <div class="initiative-metric">
+              <span class="metric-pill">Zero-Surprise 24&times;7 Uptime</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Verification Section -->
+    <section class="section" id="certifications" aria-labelledby="certifications-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Verified Credentials</span>
+            <h2 id="certifications-heading" class="section-title">Certifications &amp; Verification</h2>
+            <p class="section-desc">
+              Click the Oracle certification preview to inspect the official eCertificate image, or verify the HackerRank
+              SQL (Advanced) credential directly online.
+            </p>
+          </div>
+        </div>
+
+        <div class="certs-grid">
+          <!-- Certification 1: Oracle Certified Foundations Associate (with clickable image modal) -->
+          <article class="cert-card cert-oracle glow-card reveal-item">
+            <div class="cert-badge-row">
+              <span class="issuer-pill issuer-oracle">Oracle University</span>
+              <span class="verify-status">
+                <svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor" width="15" height="15">
+                  <path fill-rule="evenodd" d="M16.403 12.652a3 3 0 000-5.304 3 3 0 00-3.75-3.751 3 3 0 00-5.305 0 3 3 0 00-3.751 3.75 3 3 0 000 5.305 3 3 0 003.75 3.751 3 3 0 005.305 0 3 3 0 003.751-3.75zm-2.546-4.46a.75.75 0 00-1.214-.883l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z" clip-rule="evenodd" />
+                </svg>
+                Valid Until Dec 01, 2028
+              </span>
+            </div>
+
+            <button
+              type="button"
+              class="cert-thumb-btn"
+              id="open-oracle-thumb"
+              aria-label="Open Oracle Certified Foundations Associate certificate image"
+            >
+              <img
+                src="./Oracle%20certificate%20of%20Prashant%20Rahinj.jpg"
+                alt="Oracle Certified Foundations Associate — Agentic AI Certificate of Recognition awarded to Prashant Rahinj"
+                width="800"
+                height="533"
+                loading="lazy"
+                class="cert-thumb-img"
+              >
+              <span class="cert-thumb-overlay" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+                  <circle cx="11" cy="11" r="7" />
+                  <path stroke-linecap="round" d="M21 21l-4.35-4.35M11 8v6M8 11h6" />
+                </svg>
+                <span>Click to View Certificate</span>
+              </span>
+            </button>
+
+            <div class="cert-body">
+              <h3 class="cert-title">Oracle Certified Foundations Associate</h3>
+              <p class="cert-sub">Agentic AI Certified Foundations Associate</p>
+              <dl class="cert-meta">
+                <div>
+                  <dt>Issued</dt>
+                  <dd>December 01, 2026</dd>
+                </div>
+                <div>
+                  <dt>Credential ID</dt>
+                  <dd><code>103584295AAI26OFA</code></dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="cert-actions">
+              <button type="button" class="btn btn-primary btn-full" id="open-oracle-btn">
+                <svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor" width="18" height="18">
+                  <path d="M10 12.5a2.5 2.5 0 100-5 2.5 2.5 0 000 5z" />
+                  <path fill-rule="evenodd" d="M.664 10.59a1.651 1.651 0 010-1.186A10.004 10.004 0 0110 3c4.257 0 7.893 2.66 9.336 6.41.147.381.146.804 0 1.186A10.004 10.004 0 0110 17c-4.257 0-7.893-2.66-9.336-6.41zM14 10a4 4 0 11-8 0 4 4 0 018 0z" clip-rule="evenodd" />
+                </svg>
+                <span>Verify &amp; View Certificate Image</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Certification 2: HackerRank SQL (Advanced) -->
+          <article class="cert-card cert-sql glow-card reveal-item">
+            <div class="cert-badge-row">
+              <span class="issuer-pill issuer-hackerrank">HackerRank</span>
+              <span class="verify-status">
+                <svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor" width="15" height="15">
+                  <path fill-rule="evenodd" d="M16.403 12.652a3 3 0 000-5.304 3 3 0 00-3.75-3.751 3 3 0 00-5.305 0 3 3 0 00-3.751 3.75 3 3 0 000 5.305 3 3 0 003.75 3.751 3 3 0 005.305 0 3 3 0 003.751-3.75zm-2.546-4.46a.75.75 0 00-1.214-.883l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z" clip-rule="evenodd" />
+                </svg>
+                Online Verification
+              </span>
+            </div>
+
+            <div class="sql-showcase" aria-hidden="true">
+              <div class="sql-showcase-grid"></div>
+              <div class="sql-emblem">
+                <span class="sql-code-pill">SELECT * FROM verified_skills</span>
+                <div class="sql-emblem-title">SQL (Advanced)</div>
+                <span class="sql-emblem-sub">Query Optimization • Window Functions • Joins • Analytics</span>
+              </div>
+            </div>
+
+            <div class="cert-body">
+              <h3 class="cert-title">SQL (Advanced) Skill Certification</h3>
+              <p class="cert-sub">Verified proficiency in complex SQL queries, aggregations, window functions, and relational data optimization.</p>
+              <dl class="cert-meta">
+                <div>
+                  <dt>Platform</dt>
+                  <dd>HackerRank</dd>
+                </div>
+                <div>
+                  <dt>Verification ID</dt>
+                  <dd><code>e4b58f726fe6</code></dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="cert-actions cert-actions-split">
+              <a
+                href="https://www.hackerrank.com/certificates/iframe/e4b58f726fe6"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >
+                <span>Verify on HackerRank</span>
+                <svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor" width="17" height="17">
+                  <path fill-rule="evenodd" d="M4.25 5.5a.75.75 0 00-.75.75v8.5c0 .414.336.75.75.75h8.5a.75.75 0 00.75-.75v-4a.75.75 0 011.5 0v4A2.25 2.25 0 0112.75 17h-8.5A2.25 2.25 0 012 14.75v-8.5A2.25 2.25 0 014.25 4h5a.75.75 0 010 1.5h-5z" clip-rule="evenodd" />
+                  <path fill-rule="evenodd" d="M6.194 12.753a.75.75 0 001.06.053L16.5 4.44v2.81a.75.75 0 001.5 0v-4.5a.75.75 0 00-.75-.75h-4.5a.75.75 0 000 1.5h2.553l-9.056 8.194a.75.75 0 00-.053 1.06z" clip-rule="evenodd" />
+                </svg>
+              </a>
+              <button type="button" class="btn btn-ghost" id="open-sql-modal-btn">
+                Preview Embed
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-panel glow-card reveal-item">
+          <div class="contact-intro">
+            <span class="section-eyebrow">Get In Touch</span>
+            <h2 id="contact-heading" class="section-title">Let's Build Reliable Cloud Infrastructure</h2>
+            <p class="section-desc">
+              Available for Cloud Engineering, Linux System Administration, DevOps Automation, and Large-Scale Data
+              Migration roles and consulting.
+            </p>
+          </div>
+
+          <div class="contact-cards">
+            <div class="contact-item">
+              <span class="contact-label">Email</span>
+              <a href="mailto:prahinj119@gmail.com" class="contact-value">prahinj119@gmail.com</a>
+              <button type="button" class="btn btn-sm btn-ghost copy-btn" data-copy="prahinj119@gmail.com" data-label="Email">
+                Copy Email
+              </button>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">Phone</span>
+              <a href="tel:+919765012382" class="contact-value">+91 9765012382</a>
+              <button type="button" class="btn btn-sm btn-ghost copy-btn" data-copy="+91 9765012382" data-label="Phone number">
+                Copy Phone
+              </button>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">Location</span>
+              <span class="contact-value">Pune, Maharashtra, India</span>
+              <a href="mailto:prahinj119@gmail.com?subject=Opportunity%20for%20Prashant%20Rahinj" class="btn btn-sm btn-primary">
+                Send Email
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="footer-year">2026</span> Prashant Laxman Rahinj. Cloud, Linux &amp; DevOps Portfolio.</p>
+      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Native Modal Dialog for Oracle Certificate Image -->
+  <dialog id="oracle-cert-dialog" class="cert-dialog" closedby="any" aria-labelledby="oracle-dialog-title">
+    <div class="dialog-shell">
+      <header class="dialog-header">
+        <div>
+          <h1 id="oracle-dialog-title" class="dialog-title">Oracle Certified Foundations Associate</h1>
+          <p class="dialog-subtitle">Agentic AI Certified Foundations Associate • Credential ID: <code>103584295AAI26OFA</code></p>
+        </div>
+        <form method="dialog">
+          <button type="submit" class="dialog-close-btn" aria-label="Close certificate preview" autofocus>
+            <svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor" width="20" height="20">
+              <path d="M6.28 5.22a.75.75 0 00-1.06 1.06L8.94 10l-3.72 3.72a.75.75 0 101.06 1.06L10 11.06l3.72 3.72a.75.75 0 101.06-1.06L11.06 10l3.72-3.72a.75.75 0 00-1.06-1.06L10 8.94 6.28 5.22z" />
+            </svg>
+          </button>
+        </form>
+      </header>
+
+      <figure class="dialog-figure">
+        <div class="dialog-img-frame" id="oracle-img-frame">
+          <img
+            src="./Oracle%20certificate%20of%20Prashant%20Rahinj.jpg"
+            alt="Full-size Oracle Certified Foundations Associate certificate for Prashant Rahinj, issued December 01, 2026 and valid until December 01, 2028"
+            class="dialog-cert-img"
+            id="oracle-full-img"
+          >
+        </div>
+        <figcaption class="dialog-caption">
+          Issued December 01, 2026 • Valid until December 01, 2028 • Scan QR code on certificate to verify with Oracle University.
+        </figcaption>
+      </figure>
+
+      <footer class="dialog-footer">
+        <button type="button" class="btn btn-ghost btn-sm" id="toggle-zoom-btn" aria-pressed="false">
+          Zoom In
+        </button>
+        <a href="./Oracle%20certificate%20of%20Prashant%20Rahinj.jpg" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+          Open Original Image &nearr;
+        </a>
+      </footer>
+    </div>
+  </dialog>
+
+  <!-- Native Modal Dialog for HackerRank SQL Verification Embed -->
+  <dialog id="sql-cert-dialog" class="cert-dialog cert-dialog-wide" closedby="any" aria-labelledby="sql-dialog-title">
+    <div class="dialog-shell">
+      <header class="dialog-header">
+        <div>
+          <h1 id="sql-dialog-title" class="dialog-title">HackerRank SQL (Advanced) Verification</h1>
+          <p class="dialog-subtitle">Official Verification Record • ID: <code>e4b58f726fe6</code></p>
+        </div>
+        <form method="dialog">
+          <button type="submit" class="dialog-close-btn" aria-label="Close SQL certificate preview" autofocus>
+            <svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor" width="20" height="20">
+              <path d="M6.28 5.22a.75.75 0 00-1.06 1.06L8.94 10l-3.72 3.72a.75.75 0 101.06 1.06L10 11.06l3.72 3.72a.75.75 0 101.06-1.06L11.06 10l3.72-3.72a.75.75 0 00-1.06-1.06L10 8.94 6.28 5.22z" />
+            </svg>
+          </button>
+        </form>
+      </header>
+
+      <div class="iframe-wrap">
+        <iframe
+          id="sql-verify-iframe"
+          title="HackerRank SQL Advanced Certificate Verification"
+          data-src="https://www.hackerrank.com/certificates/iframe/e4b58f726fe6"
+          loading="lazy"
+          referrerpolicy="no-referrer"
+        ></iframe>
+      </div>
+
+      <footer class="dialog-footer">
+        <span class="dialog-note">If the embedded frame is blocked by browser privacy rules, open the direct verification link:</span>
+        <a
+          href="https://www.hackerrank.com/certificates/iframe/e4b58f726fe6"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary btn-sm"
+        >
+          Open Verification Page &nearr;
+        </a>
+      </footer>
+    </div>
+  </dialog>
+
+  <!-- Accessible Live Region for Copy Feedback -->
+  <div id="toast-announcer" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
